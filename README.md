@@ -185,3 +185,26 @@ GitHub: https://github.com/Greeshma-3
 ## 📄 License
 
 This project was developed as an academic / demonstration project.
+
+## Application Screenshots
+
+### Login
+![Login](screenshots/01-login.png)
+
+### Registration
+![Register](screenshots/02-register.png)
+
+### Home
+![Home](screenshots/04-home-products.png)
+
+### Shopping Cart
+![Cart](screenshots/05-shopping-cart.png)
+
+### Checkout
+![Checkout](screenshots/06-checkout.png)
+
+### Order Success
+![Success](screenshots/07-order-success.png)
+
+### My Orders
+![Orders](screenshots/08-my-orders.png)
