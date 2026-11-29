@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "438635107946",
+    "project_id": "gree-mart",
+    "storage_bucket": "gree-mart.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:438635107946:android:2bbe1757f73c1a88fa5c13",
+        "android_client_info": {
+          "package_name": "com.example.gree_mart"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_R9hozNojaOka36T6OtPQ4cqAB8rb-Dg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
